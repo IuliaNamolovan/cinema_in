@@ -1,0 +1,22 @@
+[project]
+name = "cinema-in"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "IuliaNamolovan", email = "berghiiiulia@yahoo.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "alembic>=1.20.1",
+    "fastapi[standard]>=0.168.4",
+    "psycopg[binary]>=3.3.11",
+    "sqlalchemy>=2.1.10",
+]
+
+[project.scripts]
+cinema-in = "cinema_in:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
